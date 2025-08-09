@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- CSS Eksternal Link -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+
+    <header class="text-center">
+        <h1 class="text-3xl font-bold">Todo List Sasa</h1>
+    </header>
+
+    <main class="px-[16]">
+
+        <form>
+
+            <div class="flex justify-center items-center space-x-2 mt-4">
+                <input type="text" id="todo_input" placeholder="Add a new todo" class="border border-gray-300 p-2 rounded-lg" >
+                <input type="date" id="date_input" placeholder="Add a new todo" class="border border-gray-300 p-2 rounded-lg" >
+                <button type="button" id="add_todo_button" onclick="validateForm();" class="bg-blue-500 text-white p-2 rounded-lg">Add Todo</button>
+            </div>
+        </form>
+
+        <!-- Action Section -->
+        <section class="flex justify-between mt-2 px-10">
+            <button id="filter_button" class="bg-yellow-500 text-white p-2 rounded-lg">Filter</button>
+            <button onclick="clearTodos();" class="bg-red-500 text-white p-2 rounded-lg">Delete All</button>
+        </section>
+
+        <!-- Table Section -->
+        <table class="w-full mt-4" >
+            <tr class="text-xl">
+                <th class="bg-red-500">Todo List</th>
+                <th class="bg-blue-500">Date</th>
+                <th class="bg-yellow-500">Status</th>
+                <th class="bg-green-500">Actions</th>
+            </tr>
+
+            <tbody id="todo_table_body" style="text-align: center;">
+                <tr id="no-task-row"><td colspan="4" class="center">No task found</td></tr>
+                <!-- <tr>
+                    <td class="border-b">Sample Todo</td>
+                    <td class="border-b">2025-01-01</td>
+                    <td class="border-b">Pending</td>
+                    <td class="border-b">
+                        <button class="bg-green-500 text-white p-1 rounded">Edit</button>
+                        <button class="bg-red-500 text-white p-1 rounded">Delete</button>
+                    </td>
+                </tr> -->
+            </tbody>
+        </table>
+
+    </main>
+
+    <footer>
+        <p class="text-center text-gray-500 p-20">© 2025 Todo List Sasa. All rights reserved.</p>
+    </footer>
+
+
+    <!-- Javascript Eksternal Link -->
+    <script src="js/script.js"></script>
+</body>
+</html>
